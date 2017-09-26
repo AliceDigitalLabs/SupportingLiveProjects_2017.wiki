@@ -1,5 +1,13 @@
-Need some advice or information? Make sure you have set up you project gmail account first!
-#Project Managers
-Contact digitallabs via [Alice](mailto:alicedigitallabs@gmail.com)
+Need some advice or information? [[Make sure you have set up your team's accounts first!|Setting-up-your-team]]
 # Team Members
-Ask your project manager to contact [Alice](mailto:alicedigitallabs@gmail.com) on your behalf.
+Ask your project manager to contact [Alice](mailto:alicedigitallabs@gmail.com) on your behalf. We are looking after many teams this year, so it's really important that we keep traffic down. If it's really urgent, please come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). We'll be very happy to see you! 
+#Project Managers
+Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
+In the subject area, write a title which is easy to categorise, for example:  
+```
+OpenWRT: Router Hardware: Flashing: error message
+```
+In the body text, give us as much useful detail as you can.  
+We will take a look at your mail, tag it and add it to the [issues list](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/issues). Then we'll send you an email with a link to the issue. So you can watch it, and we can keep track of it. If your question has already been asked and answered, we'll send you a link to the issue that answered it.
+
+
