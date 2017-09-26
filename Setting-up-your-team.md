@@ -18,11 +18,14 @@ The Project  Manager must also:
 1. set up a project GMail Account which will represent the Project's interests.
 1. use the project GMail Account to set up a GitHub account
 1. use the project GitHub Account to set up a Project Organisation
-1. Invite [Alice](https://github.com/AliceDigitalLabs), as an **admin** to their project's GitHub organisation
-1. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to their project's Trello board
+1. Invite [Alice](https://github.com/AliceDigitalLabs), as an **admin** to any GitHub projects they create
+1. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to any Trello boards they create
+1. Invite the team members as *write* to any GitHub projects they create
+1. Invite the team members as to any Trello boards they create
 
 ## The Rules
 Your GitHub account is **public**.
+1. Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
 1. Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
 1. Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
 
