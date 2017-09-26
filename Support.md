@@ -1,4 +1,4 @@
-Need some advice or information?  
+Need some advice or information?  Ask Alice.
 # Whoa!
 [[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
 (but if you need help with this, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). Ask for DigitalLabs)
