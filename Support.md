@@ -1,7 +1,7 @@
 Need some advice or information? [[Make sure you have set up your team's accounts first!|Setting-up-your-team]]
 # Team Members
 Ask your project manager to contact [Alice](mailto:alicedigitallabs@gmail.com) on your behalf. We are looking after many teams this year, so it's really important that we keep traffic down. If it's really urgent, please come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). We'll be very happy to see you! 
-#Project Managers
+# Project Managers
 Contact DigitalLabs via [Alice](mailto:alicedigitallabs@gmail.com), using your [[project's gmail account|Setting-up-your-team]].  
 In the subject area, write a title which is easy to categorise, for example:  
 ```
