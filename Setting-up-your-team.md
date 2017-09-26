@@ -1,0 +1,24 @@
+# People
+One of the first things you should do is appoint two roles:
+
+* project manager
+* technical lead
+
+These two roles are no more or less important than the other members of the team. No dictators here.  
+The roles are for communication.  
+The project manager gets an understanding of what is happening in the project, and communicates it to everyone within the project, and external to the project.  
+The technical lead is responsible for collating the technical investigations into an overall design, which is OK'd by everyone in the the team. They must communicate the ideas behind that design to the rest of the team, and communicate the technical ideas of the developers to the project manager.  
+
+# Accounts
+## All team
+Each team member must enrol to [GitHub](https://github.com/) and [Trello](https://trello.com/). 
+
+## Project Manager
+The Project  Manager must also:
+1. set up a project GMail Account which will represent the Project's interests.
+1. use the project GMail Account to set up a GitHub account
+1. use the project GitHub Account to set up a Project Organisation
+1. Invite [Alice](https://github.com/AliceDigitalLabs) to their project's GitHub organisation
+1. Invite [Alice](https://trello.com/alicedigitallabs) to their project's Trello board
+
+
