@@ -1,7 +1,7 @@
 Need some advice or information?  
 # Whoa!
-[[Make sure you have set up your team's accounts first!|Setting-up-your-team]]
-(but if you need help with this, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm) ask for DigitalLabs)
+[[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
+(but if you need help with this, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). Ask for DigitalLabs)
 # Team Members
 Ask your project manager to contact [Alice](mailto:alicedigitallabs@gmail.com) on your behalf. We are looking after many teams this year, so it's really important that we keep traffic down. If it's really urgent, please come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). We'll be very happy to see you! 
 # Project Managers
