@@ -2,7 +2,7 @@ We're holding workshops for you to get advice and present your deliverables! Her
 You need to send at least your project manager to all the meetings. But you're selling yourself short if you don't send EVERYBODY! Don't forget, this will be a chance to share your ideas with other teams, and go for a delicious beer afterwards.
 
 |Workshop|Location|Date|Term-Week|Time|
-|-|-|-|-|
+|-|-|-|-|-|
 |DIGITAL LABS WORKSHOP 1: ALL TEAMS: TEAM SETUP|The Shed|24.10.2017|1-5|1700 - 2000|
 |DIGITAL LABS WORKSHOP 2: ALL TEAMS: PRESENTATION: 1st DRAFT REQUIREMENTS|The Shed|31.10.2017|1-6|1700 - 2000|
 |DIGITAL LABS WORKSHOP 3: ALL TEAMS: PRESENTATION: FINAL REQUIREMENTS|The Shed|14.11.2017|1-8|1700 - 2000|
