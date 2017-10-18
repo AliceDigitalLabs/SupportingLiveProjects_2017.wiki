@@ -26,12 +26,12 @@ We'll go through setting up our teams, and [essential accounts](https://github.c
 After this set-up, we should have:
 
 * Google account for each project
-* SourceTree installed for each team member
 * Trello account for each team member
 * GitHub account for each team member
-* Project Overview Trello board, with a team, and all members added, including Alice
-* Base Project in GitHub, with an organisation and all members added, including Alice
-* Base Project in SourceTree for each member
+* Project Overview Trello board, with a team, and all members added, including [Alice](https://github.com/AliceDigitalLabs)
+* Base Project in GitHub, with an organisation and all members added, including [Alice](https://github.com/AliceDigitalLabs)
+* SourceTree installed for each team member
+* Base Project in SourceTree for each team member
 * Base Project **effort_committment.xlsx** uploaded to project [Google Spreadsheets](https://docs.google.com/spreadsheets/) 
 
 
