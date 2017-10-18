@@ -40,7 +40,7 @@ We'll get an understanding of how much effort your team can bring to your projec
 * Use the effort_commitment spreadsheet you uploaded to google docs
 * Copy the example user 'Bob' for each team member
 * Each team member can now change the sheet to reflect the effort they can give, over the course of the project
-* Once everybody is satisfied with their commitment, the effort hours you can commit to the project is given
+* Once everybody is satisfied with their commitment, you can see how much effort can be committed to the project in total, and for each week.
 
 ## Know your brief
 
