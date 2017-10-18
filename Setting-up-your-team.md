@@ -17,8 +17,8 @@ Each team member must enrol to [GitHub](https://github.com/) and [Trello](https:
 ## Project Manager
 The Project  Manager must also:
 1. set up a project GMail Account which will represent the Project's interests.
-1. use the project GMail Account to set up a GitHub account
-1. use the project GitHub Account to set up a Project Organisation
+1. use their GitHub Account to set up a Project Organisation
+1. use their GitHub account to create a base project, unpack the [project template](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/project_template) into it.
 1. Invite [Alice](https://github.com/AliceDigitalLabs), as an **admin** to any GitHub projects they create
 1. Invite [Alice](https://trello.com/alicedigitallabs) as an **admin** to any Trello boards they create
 1. Invite the team members as **write** to any GitHub projects they create
@@ -26,9 +26,8 @@ The Project  Manager must also:
 
 ## The Rules
 Your GitHub account is **public**.
-1. Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
-1. Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
-1. Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
+* Absolutely NO usernames, passwords or certificates. EVER. Store them locally ONLY, if you have to.
+
 
 Your GitHub account is **public**.
 1. No personally identifiable information
