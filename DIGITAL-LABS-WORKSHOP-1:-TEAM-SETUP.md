@@ -34,6 +34,17 @@ After this set-up, we should have:
 * Base Project in SourceTree for each team member
 * Base Project **effort_committment.xlsx** uploaded to project [Google Spreadsheets](https://docs.google.com/spreadsheets/) 
 
+## Know your resources
+We'll get an understanding of how much effort your team can bring to your project, so that you can begin to shape your MVP.
+
+* Use the effort_commitment spreadsheet you uploaded to google docs
+* Copy the example user 'Bob' for each team member
+* Each team member can now change the sheet to reflect the effort they can give, over the course of the project
+* Once everybody is satisfied with their commitment, the effort hours you can commit to the project is given
+
+## Know your brief
+
+We'll spend the last part of the session discussing where to start with the brief.
 
 
 
