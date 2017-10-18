@@ -1,5 +1,5 @@
 ## Workshop
-
+* If you have a laptop, please BRING IT!
 * starts at 5pm
 * finishes at 8pm
 * in the [shed](https://goo.gl/maps/aGSE7MFsgUm)
