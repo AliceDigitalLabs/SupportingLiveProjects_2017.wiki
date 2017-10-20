@@ -30,7 +30,7 @@ After this set-up, we should have:
 * GitHub account for each team member
 * Project Overview Trello board, with a team, and all members added, including [Alice](https://github.com/AliceDigitalLabs)
 * Base Project in GitHub, with an organisation and all members added, including [Alice](https://github.com/AliceDigitalLabs)
-* SourceTree installed for each team member
+* [SourceTree](https://www.sourcetreeapp.com/) installed for each team member
 * Base Project in SourceTree for each team member
 * Base Project **effort_committment.xlsx** uploaded to project [Google Spreadsheets](https://docs.google.com/spreadsheets/) 
 
