@@ -2,6 +2,8 @@
 * Please register on [eventbrite](https://www.eventbrite.co.uk/e/digital-labs-workshop-1-all-teams-team-setup-tickets-39178247192)
 
 ## Workshop
+This is the first workshop for Live Project teams. We will be helping you set up your teams, and telling you what to expect as you run your Live Project.
+
 * If you have a laptop, please BRING IT!
 * starts at 5pm
 * finishes at 8pm
