@@ -1,3 +1,6 @@
+## Tell us you're coming!
+* register on [eventbrite](https://www.eventbrite.co.uk/e/digital-labs-workshop-1-all-teams-team-setup-tickets-39178247192)
+
 ## Workshop
 * If you have a laptop, please BRING IT!
 * starts at 5pm
