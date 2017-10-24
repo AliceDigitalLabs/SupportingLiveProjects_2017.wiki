@@ -19,7 +19,8 @@ The Project  Manager must also:
 1. set up a project GMail Account which will represent the Project's interests. Eg. 
 ```
 MMU_<teamname>_2017@gmail.com  ---->   MMU_TeamGreen_2017@gmail.com 
-```
+```  
+This is your Project Identity.
 1. use their GitHub Account to set up a Project Organisation
 1. use their GitHub account to create a base project, unpack the [project template](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/project_template) into it.
 1. Invite [Alice](https://github.com/AliceDigitalLabs), as an **admin** to any GitHub projects they create
