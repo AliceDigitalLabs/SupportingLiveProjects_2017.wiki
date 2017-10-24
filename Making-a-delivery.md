@@ -8,7 +8,7 @@ We love deliveries!
 2. If you haven't already, create a page called 'progress reports'
 3. Create a page for each individual progress report
 4. Link to the report from the 'progress report'.
-5. Use your project Gmail account to send us an email. In the subject, put 'Progress'. In the body, put a link to the progress report in the wiki. And ask us how we are! We like that.
+5. Use your project Gmail account to send us an email, via [Alice](mailto:alicedigitallabs@gmail.com). In the subject, put 'Progress'. In the body, put a link to the progress report in the wiki. And ask us how we are! We like that.
 
 # Delivering project documentation
 1. Use your GitHub repo
