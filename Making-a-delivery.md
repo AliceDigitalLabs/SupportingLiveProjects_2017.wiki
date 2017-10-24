@@ -13,12 +13,12 @@ We love deliveries!
 # Delivering project documentation
 1. Use your GitHub repo
 2. Check-in your documentation
-3. Use your project Gmail account to send us an email. In the subject, put 'Delivery'. In the body, put a link to the documentation (use your browser, go to github, login to your account, find the file, copy the link address. Easy!)
+3. Use your project Gmail account to send us an emailvia [Alice](mailto:alicedigitallabs@gmail.com). In the subject, put 'Delivery'. In the body, put a link to the documentation (use your browser, go to github, login to your account, find the file, copy the link address. Easy!)
 
 
 # Delivering a binary
 1. Github doesn't like individual files over about 10MB.
 2. To store these files, you will need to upload them to the Google Drive facility associated with your project [[gmail account|Setting-up-your-team]].
 3. Use google drive to share the file, or the folder it is in. Copy the link it gives you.
-4. Use your project Gmail account to send us an email. In the subject, put 'Delivery'. In the body, the link to the file.
+4. Use your project Gmail account to send us an emailvia [Alice](mailto:alicedigitallabs@gmail.com). In the subject, put 'Delivery'. In the body, the link to the file.
 
