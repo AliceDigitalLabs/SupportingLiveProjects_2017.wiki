@@ -6,7 +6,7 @@ Project Managers: [Information about Making a delivery](https://github.com/Alice
 Project Managers: [Information about what to deliver](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/handout/your_project.pdf)    
 
 |Sprint|Date|Term-Week|Type|
-|-|-|-|-|-|
+|-|-|-|-|
 |1|03.11.2017|1-6|Requirements Draft 1|
 |2||17.11.2017|1-8|Requirements|
 |3|01.12.2017|1-10|Design Draft 1|
