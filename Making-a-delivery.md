@@ -3,7 +3,6 @@ We love deliveries!
 [[Make sure you have set up your team's accounts first!|Setting-up-your-team]]  
 (but if you need help with this, come to the [shed](https://goo.gl/maps/aGSE7MFsgUm). Ask for DigitalLabs)
 # Delivering a Progress Report
-
 1. Use the Wiki on your Project's Github repo. 
 2. If you haven't already, create a page called 'progress reports'
 3. Create a page for each individual progress report
