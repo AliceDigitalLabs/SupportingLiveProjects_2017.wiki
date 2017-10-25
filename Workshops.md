@@ -1,5 +1,6 @@
-We're holding workshops for you to get advice and get help with your deliverables! Here are the preliminary dates, to be confirmed.
+We're holding workshops for you to get advice and get help with your deliverables!  
 You need to send at least your project manager to all the meetings. But you're selling yourself short if you don't send EVERYBODY! Don't forget, this will be a chance to share your ideas with other teams, and go for a delicious beer afterwards.
+
 
 |Workshop|Location|Date|Term-Week|Time|
 |-|-|-|-|-|
