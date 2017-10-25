@@ -1,5 +1,5 @@
 ## Deliveries
-All projects run under the principles of the [Agile Manifesto]() release regularly, at the end of very sprint. It's important to the client, and also to your motivation. It's great to get something out there! 
+All projects run under the principles of the [Agile Manifesto](http://agilemanifesto.org/principles.html) release regularly, at the end of very sprint. It's important to the client, and also to your motivation. It's great to get something out there! 
 This page is a release schedule to let project managers know what releases are required, and when.  
 
 Project Managers: [Information about Making a delivery](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Making-a-delivery)  
