@@ -2,7 +2,7 @@
 
 We would like you to interpret our brief. We need to compromise with you, so that we get a useful implementation of the brief in the timescale available.  
 
-This delivery needs to completely describe your product, but as a relatively high level, so that it's not too much work to do to deliver! There is still another sprint after this to get the requirements right.
+This delivery needs to completely describe your product, but at a relatively high level, so that it's not too much work to do to deliver! There is still another sprint after this to get the requirements right.
 
 Here's what we need:
 
