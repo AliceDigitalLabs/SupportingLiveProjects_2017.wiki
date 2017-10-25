@@ -52,4 +52,4 @@ Assign a Team Member to each investigation.
 * use the [Scrum for Trello]() plugin to note the amount of time it took. 
 * move the card into the 'Done' list.
 
-[Not sure about making a delivery?](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/handout/your_project.pdf)
+[Not sure about making a delivery?](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Making-a-delivery)
