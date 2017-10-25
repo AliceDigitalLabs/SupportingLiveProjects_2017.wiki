@@ -39,7 +39,7 @@ In the Investigations board, we need:
 * List: 'Done' 
 
 Describe any investigations to be done which will help support the implementation decisions for a particular feature. *One card per investigation.*   
-** You do not have to complete all the investigations**  
+**You do not have to complete all the investigations**  
 
 Put the investigations in the **ToDo** List.  
 Assign a Team Member to each investigation.  
