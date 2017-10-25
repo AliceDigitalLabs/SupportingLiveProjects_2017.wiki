@@ -38,9 +38,17 @@ In the Investigations board, we need:
 * List: 'Pending'
 * List: 'Done' 
 
-Describe any investigations to be done which will help support the implementation decisions for a particular feature. *One card per investigation.* 
-Put the investigations in the ToDo List.
-Assign a Team Member to each investigation.
+Describe any investigations to be done which will help support the implementation decisions for a particular feature. *One card per investigation.*   
+** You do not have to complete all the investigations**  
+
+Put the investigations in the **ToDo** List.  
+Assign a Team Member to each investigation.  
+
+When you start an investigation:  
 Use the [Scrum for Trello]() plugin to estimate how long an investigation will take.
-Once the investigation is done, use the [Scrum for Trello]() plugin to note the amount of time it took. Move the card into the 'Done' list.
+Put the investigation card into the ToDo List
+
+Once the investigation is done:  
+* use the [Scrum for Trello]() plugin to note the amount of time it took. 
+* move the card into the 'Done' list.
 
