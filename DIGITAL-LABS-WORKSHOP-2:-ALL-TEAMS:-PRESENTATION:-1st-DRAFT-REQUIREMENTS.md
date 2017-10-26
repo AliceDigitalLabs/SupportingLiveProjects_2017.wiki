@@ -34,7 +34,7 @@ You should have:
 * Installed Source Tree (or other GitHub GUI)
 * Synced a local Git repo with your GitHub remote repo
 * Added the template project to you local repo
-* Added your brief to you template repo
+* Added your brief to your template repo
 * Checked-in your changes
 
 ## Effort Budget
