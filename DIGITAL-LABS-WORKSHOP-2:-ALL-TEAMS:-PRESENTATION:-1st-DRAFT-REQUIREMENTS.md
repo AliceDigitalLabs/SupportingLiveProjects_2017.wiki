@@ -1,6 +1,21 @@
 ## Tell us you're coming!
 * Please register on [eventbrite](------)
 
+## Make sure you're up to speed
+Last time, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/workshops/WORKSHOP1_TEAMSETUP/team_setup.pdf)  
+You should have:
+* A [project handout](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/handout)
+* A project manager
+* A technical lead 
+* A project identity
+* A project overview board for you project, in Trello
+* A top level repo for your project, in GitHub
+* Installed Source Tree (or other GitHub GUI)
+* Synced a local Git repo with your GitHub remote repo
+* Added the template project to you local repo
+* Added your brief to your template repo
+* Checked-in your changes
+
 ## Workshop
 This is the second workshop for Live Project teams. We will be helping you get ready for your first deliverable: [Requirements Document 1](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements-Document-1)
 
@@ -21,21 +36,6 @@ This is the second workshop for Live Project teams. We will be helping you get r
 ## Meetup and Hellos
 1. Please make sure Alice is a member of your Team on Trello - we can't see whose board belongs to whom, if you don't!
 1. Please make sure (especially Project Managers and Tech Leads) that you have connected your phone's email client to your Project Identity's gmail account. Otherwise, we can't contact you with important information.
-
-## Catch-up
-Last time, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/workshops/WORKSHOP1_TEAMSETUP/team_setup.pdf)  
-You should have:
-* A [project handout](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/handout)
-* A project manager
-* A technical lead 
-* A project identity
-* A project overview board for you project, in Trello
-* A top level repo for your project, in GitHub
-* Installed Source Tree (or other GitHub GUI)
-* Synced a local Git repo with your GitHub remote repo
-* Added the template project to you local repo
-* Added your brief to your template repo
-* Checked-in your changes
 
 ## Effort Budget
 
