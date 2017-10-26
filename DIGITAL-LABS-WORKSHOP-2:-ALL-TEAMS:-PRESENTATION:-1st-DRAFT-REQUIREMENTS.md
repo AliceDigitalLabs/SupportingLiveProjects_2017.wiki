@@ -20,7 +20,7 @@ This is the second workshop for Live Project teams. We will be helping you get r
 
 ## Meetup and Hellos
 1. Please make sure Alice is a member of your Team on Trello - we can't see whose board belongs to whom, if you don't!
-1. Please make sure (especially Project Managers and Tech Leads) that you have connected your phone to your Project Identity. Otherwise, we can't contact you with important information.
+1. Please make sure (especially Project Managers and Tech Leads) that you have connected your phone's email client to your Project Identity's gmail account. Otherwise, we can't contact you with important information.
 
 ## Catch-up
 [Last Time](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/workshops/WORKSHOP1_TEAMSETUP/team_setup.pdf)
