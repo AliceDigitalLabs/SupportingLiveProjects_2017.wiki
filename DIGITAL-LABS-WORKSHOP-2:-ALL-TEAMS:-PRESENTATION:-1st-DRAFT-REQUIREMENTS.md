@@ -23,7 +23,7 @@ This is the second workshop for Live Project teams. We will be helping you get r
 1. Please make sure (especially Project Managers and Tech Leads) that you have connected your phone's email client to your Project Identity's gmail account. Otherwise, we can't contact you with important information.
 
 ## Catch-up
-Last time, we [set up teams].(https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/workshops/WORKSHOP1_TEAMSETUP/team_setup.pdf)
+Last time, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/workshops/WORKSHOP1_TEAMSETUP/team_setup.pdf)
 You should have:
 * A [project handout](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/handout)
 * A project manager
