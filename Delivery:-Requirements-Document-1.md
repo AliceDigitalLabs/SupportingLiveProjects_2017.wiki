@@ -10,8 +10,8 @@ Here's what we need:
 2. A Trello Board: **Implementations**
 3. A Trello Board: **Investigations**
  
-*Link to the boards from your Project Overview board 'Resources' List.*
-*Link to the boards from a document in your Base Project Repo deliveries area *
+*Link to the boards from your Project Overview board 'Resources' List.*  
+*Link to the boards from a document in your Base Project Repo deliveries area.*  
 
 Populate the boards, as we describe in [DIGITAL LABS WORKSHOP 2: ALL TEAMS: PRESENTATION: 1st DRAFT REQUIREMENTS](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/DIGITAL-LABS-WORKSHOP-2:-ALL-TEAMS:-PRESENTATION:-1st-DRAFT-REQUIREMENTS)
 
