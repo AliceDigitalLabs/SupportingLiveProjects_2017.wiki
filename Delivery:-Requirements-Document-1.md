@@ -6,7 +6,7 @@ This delivery needs to completely describe your product, but at a relatively hig
 
 Here's what we need:
 
-1. Your updated effort_committment.xlsx spreadsheet
+1. Your updated **effort_committment.xlsx** spreadsheet
 1. A Trello Board: **Features**
 1. A Trello Board: **Implementations**
 1. A Trello Board: **Investigations**
