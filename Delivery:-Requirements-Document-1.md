@@ -6,9 +6,10 @@ This delivery needs to completely describe your product, but at a relatively hig
 
 Here's what we need:
 
+1. Your updated effort_committment.xlsx spreadsheet
 1. A Trello Board: **Features**
-2. A Trello Board: **Implementations**
-3. A Trello Board: **Investigations**
+1. A Trello Board: **Implementations**
+1. A Trello Board: **Investigations**
  
 *Link to the boards from your Project Overview board 'Resources' List.*  
 *Link to the boards from a document in your Base Project Repo deliveries area.*  
