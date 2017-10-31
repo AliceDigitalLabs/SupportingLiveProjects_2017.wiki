@@ -15,7 +15,7 @@ We love deliveries!
 2. Check-in your documentation to this folder.
 3. Use your project Gmail account to send us an email via [Alice](mailto:alicedigitallabs@gmail.com). In the subject, put 'Delivery'. In the body, put a link to the documentation (use your browser, go to github, login to your account, find the file, copy the link address. Easy!)
 
-# Delivering a Trello board
+# Delivering Trello boards
 1. MAKE SURE ALICE HAS ACCESS TO THE TRELLO BOARD!
 1. Use your GitHub repo
 1. If you haven't already, create a folder in the top level, called 'deliveries'.
