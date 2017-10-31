@@ -6,7 +6,7 @@ Please register on [eventbrite](https://www.eventbrite.co.uk/e/digital-labs-work
 This workshop is about making your first delivery, [Requirements Document 1](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements-Document-1), part of this [Delivery Schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).
 
 ## Catch up
-Last time, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/workshops/WORKSHOP1_TEAMSETUP/team_setup.pdf)  
+Last time, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/DIGITAL-LABS-WORKSHOP-1:-TEAM-SETUP)  
 You should have:
 * A [project handout](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/handout)
 * A project manager
