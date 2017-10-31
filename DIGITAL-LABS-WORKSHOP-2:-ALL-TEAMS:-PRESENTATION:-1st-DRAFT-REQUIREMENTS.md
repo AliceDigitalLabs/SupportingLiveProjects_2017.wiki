@@ -41,7 +41,7 @@ This is the second workshop for Live Project teams. We will be helping you get r
 
 * Upload your Base Project **effort_committment.xlsx** to you Project Identity's [Google Spreadsheets](https://docs.google.com/spreadsheets/) 
 
-We'll get an understanding of how much effort your team can bring to your project, so that you can begin to shape your MVP.
+We'll get an understanding of how much **coding** effort your team can bring to creating your MVP.
 
 * Use the effort_commitment spreadsheet you uploaded to google docs
 * Each team member can now change the sheet to reflect the effort they can give, over the course of the project
