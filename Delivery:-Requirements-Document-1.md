@@ -19,5 +19,6 @@ Populate the boards, as we describe in [DIGITAL LABS WORKSHOP 2: ALL TEAMS: PRES
 
 ## Delivery
 
+* [Delivering Project Documents](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Making-a-delivery#delivering-project-documentation) (like spreadsheets)
 * [Delivering Trello Boards](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Making-a-delivery#delivering-trello-boards)
 * [When](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule)
