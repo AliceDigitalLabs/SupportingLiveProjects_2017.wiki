@@ -3,7 +3,7 @@
 Please register on [eventbrite](https://www.eventbrite.co.uk/e/digital-labs-workshop-2-all-teams-presentation-1st-draft-requirements-tickets-39295545033)
 
 ## Delivery
-This workshop is about making your first delivery, [Requirements Document 1](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements-Document-1), part of this [Delivery Schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).
+This workshop is about making your first delivery, [Requirements Document 1](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements-Document-1), part of the [Delivery Schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).
 
 ## Catch up
 Last time, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/DIGITAL-LABS-WORKSHOP-1:-TEAM-SETUP)  
@@ -39,7 +39,7 @@ This is the second workshop for Live Project teams. We will be helping you get r
 1. Effort Budget
 1. Briefs
 1. Boards
-1. Scope
+1. Delivery
 
 ## Effort Budget
 
