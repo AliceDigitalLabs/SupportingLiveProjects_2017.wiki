@@ -7,7 +7,7 @@ The scope of the Requirements is the business domain, up to the boundary technol
 * Update the spreadsheet with your team's current commitment
 * Check it in to your project on GitHub
 #### 2: Features Board
-As complete a description of your MVP as possible:
+As complete a description of our MVP as possible:
 * UI
 * Behaviour
 * Data Model
