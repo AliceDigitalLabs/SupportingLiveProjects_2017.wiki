@@ -21,18 +21,18 @@ Contains the following lists:
 #### 4. Implementations Board
 An up-to-date list of implementation statements.  
 e.g.  
-```
+
 |Ionic / Cordova|
 |-|
 |Reason: Client request|
-```
+
 e.g.
-```
+
 |Stored Queue|
 |-|
 |Reason: need to store data in files for upload.|
 |Link: <Link to  Investigation>|
-```
+
 
 ### How to deliver it
 If you haven't yet done so, create a folder 'deliveries' in the top level of your project.
