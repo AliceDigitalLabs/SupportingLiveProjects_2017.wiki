@@ -13,6 +13,7 @@ As complete a description of our [Minimum Viable Product](https://github.com/Ali
 * Data Model
 For each Feature, link to an investigation, if needed.
 For each Feature, link to an implementation statement, if needed.
+For UI, you may need to describe UI elements. If so, please use [Evolus Pencil](https://pencil.evolus.vn/). You can attach descriptive wireframes pics to your features. Don't forget to check your pencil files into your repo!
 #### 3: Investigations board
 The investigations board is relevant throughout the project, so is never considered complete!
 Contains the following lists:
