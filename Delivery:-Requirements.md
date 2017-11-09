@@ -1,26 +1,60 @@
 ## Delivery
 This is the delivery of the Requirements. This will be used as the input to our design and planning process.
 
-We want be able to describe our [Minimum Viable Product](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/original_prof_dev_intro/prof_dev_r.pptx) in a way which allows us to understand how much effort it will take to produce, AND evaluate what we may need to sacrifice, to guarantee a result.
-
-The Requirements delivery is the first step on the way to being able to do this. It's a complete description of the system we want: UI, behaviour and models needed to represent data it may manipulate.
-
-The scope of the Requirements is the Business Domain, up to the boundary technology; if you find yourself describing an SQL query, or some javascript, you've gone too far!
-
-Defining the requirements is a collaborative process with your client. [If you haven't met with us yet, *please* do!](). 
-
 ### What we need
 #### 1: Spreadsheet: effort_committment.xlsx
 * Update the spreadsheet with your team's current commitment
 * Check it in to your project on GitHub
 #### 2: Features Board
-As complete a description of your MVP as possible, up to the boundary technologies including:
+As complete a description of your MVP as possible:
 * UI
 * Behaviour
 * Data Model
 #### 3: Investigations board
 As complete a description of you
+
+### How to deliver it
+If you haven't yet done so, create a folder 'deliveries' in the top level of your project.
+create a folder:  
+```
+delivery_14_11_2017
+```  
+create a markdown file in the folder:  
+
+```
+requirements.md
+```
+
+In the file:
+
+1. **Title:** Project: Team name
+1. **Brief:**Link to brief 
+1. **Introduction:** introduce the project and a short summary of the requirements
+1. **Budget:** state the total effort budget in hours. Link to the checked-in spreadsheet in GitHub
+1. **Features:** link to the features board
+1. **Investigations:** link to the investigations board
+1. **Implementations:** link to the implementations board
+
+### Why we need it
+#### Describes what we want  
+We use the features board to be able to describe our [Minimum Viable Product](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/original_prof_dev_intro/prof_dev_r.pptx) in a way which will allows us to understand how much effort it will take to produce, AND evaluate what we may need to sacrifice, to guarantee a result. The Requirements delivery is the first step on the way to being able to do this. It's a complete description of the system we want: UI, behaviour and models needed to represent data it may manipulate.
+
+#### Summarises the approach we are taking
+We use the Implementations board to make statements about decisions we have taken to use a certain technology, or implement a feature in a certain way.
+#### Evidences decisions
+The Investigations board backs the implementations decisions we have made, with real, targeted investigations which focus on a specific problem and don't waste time.
+#### Stores knowledge
+The Investigations board points to knowledge acquired during investigations so we can easily refer to them in future.
+
+## Important!
+
+Defining the requirements is a collaborative process with your client. [If you haven't met with us yet, *please* do!](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings). 
+
+The scope of the Requirements is the business domain, up to the boundary technology; [if you need help in doing this please meet with us as soon as you can](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings)
  
+
+
+
 
 
 
