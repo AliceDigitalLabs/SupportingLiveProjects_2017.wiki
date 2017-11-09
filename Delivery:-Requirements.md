@@ -22,14 +22,16 @@ Contains the following lists:
 An up-to-date list of implementation statements.  
 e.g.  
 ```
-Ionic / Cordova
-Reason: Client request
+|Ionic / Cordova|
+|-|
+|Reason: Client request|
 ```
 e.g.
 ```
-Stored Queue
-Reason: need to store data in files for upload.
-Link: <Link to  Investigation>
+|Stored Queue|
+|-|
+|Reason: need to store data in files for upload.|
+|Link: <Link to  Investigation>|
 ```
 
 ### How to deliver it
