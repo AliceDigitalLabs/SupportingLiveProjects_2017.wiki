@@ -1,5 +1,6 @@
 ## Delivery
 This is the delivery of the Requirements. This will be used as the input to our design and planning process.
+The scope of the Requirements is the business domain, up to the boundary technology; [if you need help with terms like this meet with us as soon as you can](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings)
 
 ### What we need
 #### 1: Spreadsheet: effort_committment.xlsx
@@ -71,7 +72,7 @@ The Investigations board points to knowledge acquired during investigations so w
 
 Defining the requirements is a collaborative process with your client. [If you haven't met with us yet, *please* do!](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings). 
 
-The scope of the Requirements is the business domain, up to the boundary technology; [if you need help in doing this please meet with us as soon as you can](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings)
+
  
 
 
