@@ -59,6 +59,7 @@ In the file:
 1. **Implementations:** link to the implementations board
 
 ### Why we need it
+
 #### Describes what we want  
 We use the features board to be able to describe our [MVP](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/original_prof_dev_intro/prof_dev_r.pptx) in a way which will allows us to understand how much effort it will take to produce, AND evaluate what we may need to sacrifice, to guarantee a result. The Requirements delivery is the first step on the way to being able to do this. It's a complete description of the system we want: UI, behaviour and models needed to represent data it may manipulate.
 
@@ -68,7 +69,8 @@ We use the Implementations board to make statements about decisions we have take
 The Investigations board backs the implementations decisions we have made, with real, targeted investigations which focus on a specific problem and don't waste time.
 #### Stores knowledge
 The Investigations board points to knowledge acquired during investigations so we can easily refer to them in future.
-
+#### Budget and capability
+Allows us to understand how much effort there is available to apply to the project and how much is yet to be known, so we can guide you in your design and planning. 
 ## Important!
 
 Defining the requirements is a collaborative process with your client. [If you haven't met with us yet, *please* do!](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings). 
