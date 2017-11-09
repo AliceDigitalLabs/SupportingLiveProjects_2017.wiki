@@ -31,7 +31,7 @@ e.g.
 |Stored Queue|
 |-|
 |Reason: need to store data in files for upload.|
-|Link: <Link to  Investigation>|
+|Link: Link to  Investigation|
 
 
 ### How to deliver it
