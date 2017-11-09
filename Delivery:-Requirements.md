@@ -10,8 +10,27 @@ As complete a description of your MVP as possible:
 * UI
 * Behaviour
 * Data Model
+For each Feature, link to an investigation, if needed.
+For each Feature, link to an implementation statement, if needed.
 #### 3: Investigations board
-As complete a description of you
+The investigations board is relevant throughout the project, so is never considered complete!
+Contains the following lists:
+* Todo: An up-to-date list of investigations needed, prompted by describing the system in the Features board.
+* Pending: A list of investigations currently being performed. Each investigation needs an assigned person, and an estimate of the time taken for that person to do it.
+* Done: a list of completed investigations. Each investigation needs a note of the time taken to do it, a conclusion and links to evidence (source code, etc).
+#### 4. Implementations Board
+An up-to-date list of implementation statements.  
+e.g.  
+```
+Ionic / Cordova
+Reason: Client request
+```
+e.g.
+```
+Stored Queue
+Reason: need to store data in files for upload.
+Link: <Link to  Investigation>
+```
 
 ### How to deliver it
 If you haven't yet done so, create a folder 'deliveries' in the top level of your project.
