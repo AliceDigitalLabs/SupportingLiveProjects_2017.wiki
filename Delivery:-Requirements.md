@@ -7,7 +7,7 @@ The scope of the Requirements is the business domain, up to the boundary technol
 * Update the spreadsheet with your team's current commitment
 * Check it in to your project on GitHub
 #### 2: Features Board
-As complete a description of our MVP as possible:
+As complete a description of our [Minimum Viable Product](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/original_prof_dev_intro/prof_dev_r.pptx)  as possible:
 * UI
 * Behaviour
 * Data Model
@@ -59,7 +59,7 @@ In the file:
 
 ### Why we need it
 #### Describes what we want  
-We use the features board to be able to describe our [Minimum Viable Product](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/original_prof_dev_intro/prof_dev_r.pptx) in a way which will allows us to understand how much effort it will take to produce, AND evaluate what we may need to sacrifice, to guarantee a result. The Requirements delivery is the first step on the way to being able to do this. It's a complete description of the system we want: UI, behaviour and models needed to represent data it may manipulate.
+We use the features board to be able to describe our [MVP](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/original_prof_dev_intro/prof_dev_r.pptx) in a way which will allows us to understand how much effort it will take to produce, AND evaluate what we may need to sacrifice, to guarantee a result. The Requirements delivery is the first step on the way to being able to do this. It's a complete description of the system we want: UI, behaviour and models needed to represent data it may manipulate.
 
 #### Summarises the approach we are taking
 We use the Implementations board to make statements about decisions we have taken to use a certain technology, or implement a feature in a certain way.
