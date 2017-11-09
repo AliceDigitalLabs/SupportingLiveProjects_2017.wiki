@@ -50,7 +50,7 @@ requirements.md
 In the file:
 
 1. **Title:** Project: Team name
-1. **Brief:**Link to brief 
+1. **Brief:** Link to brief 
 1. **Introduction:** introduce the project and a short summary of the requirements
 1. **Budget:** state the total effort budget in hours. Link to the checked-in spreadsheet in GitHub
 1. **Features:** link to the features board
