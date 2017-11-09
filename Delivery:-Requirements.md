@@ -1,5 +1,5 @@
 ## Delivery
-This is the delivery of the Requirements. This will be used as the input to our design and planning process.
+This is the delivery of the Requirements. This will be used as the input to our design and planning process.  
 The scope of the Requirements is the business domain, up to the boundary technology; [if you need help with terms like this meet with us as soon as you can](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Meetings)
 
 ### What we need
