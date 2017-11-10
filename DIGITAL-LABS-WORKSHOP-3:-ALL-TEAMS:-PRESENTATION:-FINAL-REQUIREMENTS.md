@@ -59,7 +59,7 @@ Today is about working on your features. You already have the framework you need
 Update and check-in your effort_committment.xlsx. Be honest!
 
 ### Over to you
-We have 2 screens up today, which will show this [Trello Board](https://trello.com/b/khyS0jBM/workshop-3). Please [join the board!](https://trello.com/invite/b/khyS0jBM/1c46782f036aa16d9c4d4c5755e89ec9/workshop-3).  
+We have 2 screens up today, which will show this [Trello Board](https://trello.com/b/khyS0jBM/workshop-3). Please join the board, using this [invitation](https://trello.com/invite/b/khyS0jBM/1c46782f036aa16d9c4d4c5755e89ec9/workshop-3).  
 If you have experiences / apps/ knowledge you want to share, post them up on cards. If you have questions, post them up, too.
 
 
