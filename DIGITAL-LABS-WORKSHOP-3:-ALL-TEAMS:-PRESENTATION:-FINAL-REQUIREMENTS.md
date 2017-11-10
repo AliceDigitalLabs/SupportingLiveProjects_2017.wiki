@@ -4,5 +4,59 @@
 
 Please register on [Eventbrite](https://www.eventbrite.co.uk/e/digital-labs-workshop-3-all-teams-presentation-final-requirements-tickets-39473848343)
 
-## Delivery
-This workshop is about making your first delivery, [Requirements](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements), part of the [Delivery Schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).
+## Workshop
+This workshop is about making your second delivery, [Requirements](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements), part of the [Delivery Schedule](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).
+
+* If you have a laptop, please BRING IT!
+* If you have a smartphone, please INSTALL a TRELLO APP!
+* starts at 5pm
+* finishes at 8pm
+* in the [shed](https://goo.gl/maps/aGSE7MFsgUm)
+
+### Important
+1. Please make sure Alice is a member of your Team on Trello - we can't see whose board belongs to whom, if you don't!
+1. Please make sure (especially Project Managers and Tech Leads) that you have connected your phone's email client to your Project Identity's gmail account. Otherwise, we can't contact you with important information.
+
+## Catch up
+Last time, we started putting together [a way of organising your requirements](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/DIGITAL-LABS-WORKSHOP-2%3A-ALL-TEAMS%3A-PRESENTATION%3A-1st-DRAFT-REQUIREMENTS).  
+Previously, we [set up teams](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/DIGITAL-LABS-WORKSHOP-1:-TEAM-SETUP)  
+
+By now, you should have:  
+
+### Project
+* A [project handout](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/tree/master/docs/handout)
+* A project manager
+* A technical lead 
+* A project identity
+
+### Trello
+* Project Overview board
+* Features board
+* Investigations board
+* Implementations board
+
+### GitHub
+* A top level repo for your project
+* Source Tree (GitHub GUI) installed
+* Local Git repo synced with your GitHub remote repo
+* Template project in local repo and synced
+
+### Documents 
+* Delivery 1
+* effort_committment.xlsx
+
+### Development Tools
+* IDE? 
+* SDK?
+
+### Source Code
+* Some investigations? 
+
+## Today
+Today is about working on your features. You already have the framework you need to be working on. This workshop is about populating that framework, and sharing your experiences. 
+We have 2 screens up today, which will show this [Trello Board](https://trello.com/invite/b/khyS0jBM/1c46782f036aa16d9c4d4c5755e89ec9/workshop-3). Please join the board! 
+If you have experiences / apps/ knowledge you want to share, post them up on cards. If you have questions, post them up, too.
+
+
+
+
