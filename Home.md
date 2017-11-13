@@ -10,7 +10,7 @@ DigitalLabs are your client: we are exactly the same as the other Live Project c
 1. We have a program to help support you
 
 We don't contribute to your assessment of your Professional Development unit. These deliveries and workshops are *optional*.
-However if you stick to them, they will help you and your team produce a proper product you can be rightly proud of, and they will give you authentic project experience and skill transferable anywhere.
+However if you stick to them, they will help you and your team produce a proper product you can be rightly proud of, and they will give you authentic project experience and skills transferable *anywhere*.
 
 
 ------------
