@@ -53,7 +53,7 @@ By now, you should have:
 * Some investigations? 
 
 ## Today
-Today is about working on your features. You already have the framework you need to be working on. This workshop is about populating that framework, and sharing your experiences. 
+Today is about working on your features. You already have the framework you need to be working on. This workshop is about populating that framework, and sharing your experiences with other teams.
 
 ### Update your Effort Commitment
 Update and check-in your effort_committment.xlsx. Be honest!
