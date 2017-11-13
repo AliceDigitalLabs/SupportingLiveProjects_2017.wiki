@@ -56,7 +56,7 @@ By now, you should have:
 Today is about working on your features and sharing your experiences with other teams.
 
 ### 1: Update your Effort Commitment
-Update and check-in your effort_committment.xlsx. Be honest!
+Update and check-in your `effort_committment.xlsx`. Be honest!
 
 ### 2: Over to you
 We have 2 screens up today, which will show this [Trello Board](https://trello.com/invite/b/khyS0jBM/1c46782f036aa16d9c4d4c5755e89ec9/workshop-3).  
