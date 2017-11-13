@@ -43,7 +43,7 @@ By now, you should have:
 
 ### Documents 
 * Delivery 1
-* effort_committment.xlsx
+* `effort_committment.xlsx`
 
 ### Development Tools
 * IDE? 
