@@ -62,6 +62,11 @@ Update and check-in your effort_committment.xlsx. Be honest!
 We have 2 screens up today, which will show this [Trello Board](https://trello.com/invite/b/khyS0jBM/1c46782f036aa16d9c4d4c5755e89ec9/workshop-3).  
 If you have experiences / apps/ knowledge you want to share, post them up on cards. If you have questions, post them up, too.
 
+We will be asking question of you experiences so far - we will periodically come to your table and ask you to share you answers with the crowd.
+
+
+
+
 
 
 
