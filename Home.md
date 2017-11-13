@@ -1,7 +1,17 @@
 ## DigitalLabs Live Projects 
 This is where to come to if you have a project problem, or you need some information.  
 
-All DigitalLabs LiveProjects need deliveries! You can find the delivery schedule [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).  We're running workshops throughout your Live Project to help. [[Here's the timetable.|Deliverables:-Workshops]]
+All DigitalLabs LiveProjects need deliveries! You can find the delivery schedule [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).  
+We're running workshops throughout your Live Project to help. [[Here's the timetable.|Deliverables:-Workshops]]
+
+DigitalLabs are your client: we are exactly the same as the other Live Project clients, with two exceptions: 
+
+1. We belong to the University
+1. We have a program to help support you
+
+We don't contribute to your assessment of your Professional Development unit. These deliveries and workshops are *optional*.
+However if you stick to them, they will help you and your team produce a proper product you can be rightly proud of, and they will give you authentic project experience and skill transferable anywhere.
+
 
 ------------
 If you're requesting a meeting, go [[here|Meetings]]  
