@@ -66,7 +66,7 @@ If you have experiences / apps/ knowledge you want to share, post them up on car
 We will be asking questions of you! - we will periodically come to your table and ask you to share you answers with the crowd:
 
 1. What is your project?
-1. What platforms have you looked at?
+1. What technologies have you looked at?
 1. What are your biggest organisational challenges?
 1. What are your biggest technical challenges?
 1. What tech are you most looking forward to learning?
