@@ -69,7 +69,7 @@ We will be asking questions of you! - we will periodically come to your table an
 1. What are your biggest organisational challenges?
 1. What are your biggest technical challenges?
 1. What tech are you most looking forward to learning?
-1. How do you think this project management has helped or hindered your project's outcome?
+1. How has this development approach helped or hindered your project's outcome?
 
  
 
