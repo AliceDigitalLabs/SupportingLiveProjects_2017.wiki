@@ -72,7 +72,12 @@ We will be asking questions of you! - we will periodically come to your table an
 1. What tech are you most looking forward to learning?
 1. How has this development approach helped or hindered your project?
 
+## Next Time
+Next sprint is the start of the design phase: requirements should be (mostly) all in, and we'll start to break those features down into components, with the help of your investigations. This is where we start to quantify what could be possible in the time available. Hope all is starting to become clear ;-)
 
+Best wishes,
+
+Alice
 
 
 
