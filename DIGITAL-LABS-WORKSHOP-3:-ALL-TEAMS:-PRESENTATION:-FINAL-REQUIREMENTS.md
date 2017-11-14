@@ -63,7 +63,7 @@ We have 2 screens up today, which will show this [Trello Board](https://trello.c
 If you have experiences / apps/ knowledge you want to share, post them up on cards. If you have questions, post them up, too.
 
 ### 3: Audience Participation!
-We will be asking questions of you! - we will periodically come to your table and ask you to share you answers with the crowd:
+We will be asking questions of you! - we will periodically come to your table and ask you to share your answers with the crowd:
 
 1. What is your project?
 1. What technologies have you looked at?
@@ -72,7 +72,7 @@ We will be asking questions of you! - we will periodically come to your table an
 1. What tech are you most looking forward to learning?
 1. How has this development approach helped or hindered your project?
 
- 
+
 
 
 
