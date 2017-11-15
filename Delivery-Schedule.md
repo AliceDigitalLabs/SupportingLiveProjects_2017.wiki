@@ -10,7 +10,7 @@ Project Managers: [Information about what to deliver](https://github.com/AliceDi
 |-|-|-|-|
 |1|03.11.2017|1-6|[Requirements Draft 1](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements-Document-1)|
 |2|14.11.2017|1-8|[Requirements](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Requirements)|
-|3|01.12.2017|1-10|Design Draft 1|
+|3|01.12.2017|1-10|[Design Draft 1](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery:-Design-Draft-1)|
 |4|15.12.2017|1-12|Design and Proposal|
 |5|29.12.2017|---|Product and Progress|
 |6|12.01.2018|2-1|Product and Progress|
