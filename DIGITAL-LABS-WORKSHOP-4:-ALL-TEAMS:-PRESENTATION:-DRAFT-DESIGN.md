@@ -20,8 +20,8 @@ This workshop is about making your third delivery, [Design Draft 1](https://gith
 ### Synopsis
 This workshop is to help you complete your requirements and move into the design phase
 #### Example Organisation
-We have set up an example organisation for you to use as a template.
+We have set up an example organisation for you to use as a template.  
 The organisation is called [The Urban Wild](https://github.com/TheUrbanWild). The organisation wants to enlist the help of members of the public to log wildlife in their local area. 
-It has set up a project to produce an app to do this. The project is called [Wild Logging](https://github.com/TheUrbanWild/WildLogging).
-We have taken the project right through the requirements capture process, to give us a useful design and a set of tasks to produce that design.
+It has set up a project to produce an app to do this. The project is called [Wild Logging](https://github.com/TheUrbanWild/WildLogging).  
+We have taken the project right through the requirements capture process, to give us a useful design and a set of tasks to produce that design.  
 
