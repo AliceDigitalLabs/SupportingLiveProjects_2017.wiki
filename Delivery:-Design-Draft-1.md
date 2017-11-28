@@ -75,7 +75,7 @@ e.g.
 |Link: Link to  Investigation|
 
 
-#### Design Board
+#### 5. Design Board
 A list of components, with enough documentation to link them together.  Start with an overview, which describes the main components of the system (Apps, APIs, Backends), then drill down into the component hierarchy. Describe each component just enough to get an understanding of its complexity and where it fits.
 If the the components are too complex for one board, separate them out into their own boards. Each board must have its own Overview, and be link to from its parent.
 
@@ -85,7 +85,7 @@ Remember, this is a draft: you will be embellishing this design as is becomes ap
 
 
 
-#### Tasks
+#### 6. Tasks Board
 A list of tasks to perform to construct the components of the design.
 As you describe your components in the design board and link them together, their dependencies will become apparent.
 Starting at the foundation components, list the tasks you will need to do to create them. 
