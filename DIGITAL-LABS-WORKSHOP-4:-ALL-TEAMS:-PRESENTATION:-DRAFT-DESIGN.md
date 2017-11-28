@@ -25,3 +25,14 @@ The organisation is called [The Urban Wild](https://github.com/TheUrbanWild). Th
 It has set up a project to produce an app to do this. The project is called [Wild Logging](https://github.com/TheUrbanWild/WildLogging).  
 We have taken the project right through the requirements capture process, to give us a useful design and a set of tasks to produce that design.  
 
+### Example client code
+We have created example code for you to use in either a cross-platform app, or a single-page web application.
+
+#### Web Application
+You can find it demoed here: littlelist.github.io
+And the source code here: https://github.com/littlelist/littlelist.github.io/
+
+#### Mobile App
+see the source code for this here: https://github.com/AliceDigitalLabs/little_list
+
+
