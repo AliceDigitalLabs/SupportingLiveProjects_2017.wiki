@@ -16,3 +16,13 @@ This workshop is about making your third delivery, [Design Draft 1](https://gith
 ### Important
 1. Please make sure Alice is a member of your Team on Trello - we can't see whose board belongs to whom, if you don't!
 1. Please make sure (especially Project Managers and Tech Leads) that you have connected your phone's email client to your Project Identity's gmail account. Otherwise, we can't contact you with important information.
+
+### Synopsis
+This workshop is to help you complete your requirements and move into the design phase
+#### Example Organisation
+We have set up an example organisation for you to use as a template.
+The organisation is called [The Urban Wild](https://github.com/TheUrbanWild). The organisation wants to enlist the help of members of the public to log wildlife in their local area. 
+It has set up a project to produce an app to do this. The project is called [Wild Logging](https://github.com/TheUrbanWild/WildLogging).
+
+
+
