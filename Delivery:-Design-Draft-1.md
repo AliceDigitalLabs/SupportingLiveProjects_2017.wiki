@@ -22,12 +22,12 @@ This is the top-level document of your delivery.
 If you haven't yet done so, create a folder 'deliveries' in the top level of your project.
 create a folder:  
 ```
-delivery_14_11_2017
+delivery_01_12_2017
 ```  
 create a markdown file in the folder:  
 
 ```
-requirements.md
+design-1.md
 ```
 
 In the file:
@@ -92,6 +92,14 @@ Starting at the foundation components, list the tasks you will need to do to cre
 
 This process is there to help you understand what needs to be done, by whom, and in what order. 
 It's up to you to put helpful information into the tasks, but at a minimum, link to the component which is being affected.
+
+You will be estimating how long it takes to do each task, later.
+
+### Important!
+1. Your Features must fully describe your MVP
+1. Your Design must completely fulfil your features.
+1. Your Tasks must fully implement your components
+1. You effort budget must be up to date
 
 
 
