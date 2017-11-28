@@ -1,6 +1,9 @@
 ## Delivery
-This is the delivery of the Design Draft 1. This delivery is to check that you have successfully interpreted your brief, to produce a set of requirements, and that you have been able to use those requirements, with your investigations and implementation statements, to produce an initial design.  
+This is the delivery of the Design Draft 1. 
+This delivery is to check that you have successfully interpreted your brief, to produce a set of requirements, and that you have been able to use those requirements, with your investigations and implementation statements, to produce an initial design.  
+
 The design is a collection of components, and the relationships between them. It is closely coupled with the implementation technology. 
+
 Operating as a small business, we use the design to give us the maximum understanding of what needs to be done, with the minimum of effort. We change the design according to new information, right through the design process, and right into the construction phase. We add to the design as needed.
 The complexity of the design follows the complexity of the project we are creating. For example, if we were creating a new communications protocol within our product, then obviously, it would need to be incorporated in the design. If not, we just state the standard protocol being used and leave it at that.
 
@@ -8,6 +11,7 @@ We will be using the design to do these things:
 1. Estimate how much the MVP will cost (in effort)
 1. How long the MVP will take to produce (given our effort commitment) 
 1. Help us plan construction of the product
+1. Help us write a proposal to our client, summarising the requirements, and costs.
 
 To help you understand what we mean, please take a look at our example project, [WildLogging](https://github.com/TheUrbanWild/WildLogging)
 
