@@ -1,6 +1,6 @@
 ## DigitalLabs Live Projects 
 This is where to come to if you have a project problem, or you need some information.  
-For general information about how we handle Live Projects, you can find our handout [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/handout/your_project.pdf)
+For general information about how we handle Live Projects, you can find our handout [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/blob/master/docs/handout/your_project.pdf)  
 All DigitalLabs LiveProjects need deliveries! You can find the delivery schedule [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Delivery-Schedule).  
 We're running workshops throughout your Live Project to help. [[Here's the timetable.|Deliverables:-Workshops]]
 
