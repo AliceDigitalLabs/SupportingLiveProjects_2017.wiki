@@ -14,6 +14,7 @@ However if you stick to them, they will help you and your team produce a proper 
 
 
 ------------
+If you need to understand Prof. Dev formal course assessment, go [here|Assessment]
 If you're requesting a meeting, go [[here|Meetings]]  
 If you need support go [[here|Support]]  
 If you're setting up your team, go [[here|Setting-up-your-team]]  
