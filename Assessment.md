@@ -1,0 +1,2 @@
+DigitalLabs don't assess your Prof Dev work! As we are a client, we don't run your course.
+However, as a software development team, we know what works for us, so we put together a programme of workshops and a schedule to help you. You can find it all [[here|]]
