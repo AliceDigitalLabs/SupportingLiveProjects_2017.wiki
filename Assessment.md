@@ -6,4 +6,4 @@ If you're looking for information on how the course is formally assessed, take a
 There are also the following coversheets, which you might find useful:
 
  * [1CWK35 - Assignment Coversheet](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1523816)
- * [2CWK65 - Assignment Coversheet](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1523819)
+ * [2CWK65 - Assignment Coversheet](https://moodle.mmu.ac.uk/mod/resource/view.php?id=1523819) - which contains a definition of the 'Project Schedule'.
