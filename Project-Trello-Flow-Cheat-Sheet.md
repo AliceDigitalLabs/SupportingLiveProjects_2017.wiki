@@ -81,7 +81,7 @@ It is up to the [TechLead](https://github.com/AliceDigitalLabs/SupportingLivePro
 
 Components are heavily coupled to the implementation choices which have been made. It not intended to have a a one-to-one mapping from features to components, simply components which *fulfil* features.
 
-## [Tasks]
+## [Tasks](https://trello.com/b/QmXNmJnk/tasks)
 The Tasks board is where things really come together.
 When the the design is complete, the Tech Lead and Project Manager need to get together to create the tasks which build its components.
 A Task describes work done to build a component, or part of a component, by a SINGLE person. It has an estimate in hours. Try to chunk a task into the multiple hours, greater than 1.
