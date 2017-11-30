@@ -13,8 +13,9 @@ We use the following Trello Boards:
 1. Tasks
 
 Depending on the complexity of the project, each board can be the parent to a number of child boards.
-There are no hard and fast rules about how the boards are used. It's up to use as a team to work out what suits.
-However, here's a guide:
+There are no hard and fast rules about how the boards are used. It's up to you as a team to work out what suits.
+
+...however, here's a guide!:
 
 ## [Project Overview](https://trello.com/b/rRl2fKYh/the-urban-wild)
 Use this board as the 'Front Door' to your project. Use it to tell people where to find important resources; the brief, people, repos and other boards in the project
