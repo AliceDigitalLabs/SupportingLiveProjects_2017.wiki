@@ -18,7 +18,7 @@ There are no hard and fast rules about how the boards are used. It's up to you a
 ...however, here's a guide!:
 
 ## [Project Overview](https://trello.com/b/rRl2fKYh/the-urban-wild)
-Use this board as the 'Front Door' to your project. Use it to tell people where to find important resources; the brief, people, repos and other boards in the project
+Use this board as the 'Front Door' to your project. Use it to tell people where to find important resources; the brief, people, repos and other boards in the project.  
 Beware privacy!
 
 ## [Discussions](https://trello.com/b/MBuUGKPx/discussions)
