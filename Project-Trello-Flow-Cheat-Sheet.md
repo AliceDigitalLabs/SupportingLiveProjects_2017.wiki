@@ -57,7 +57,7 @@ This describes some UI, the way it interacts, some of the data model and some so
 
 It's not describing ANY form of implementation.
 
-## [Implementations](https://trello.com/b/4Ho1KMNu/implementations)
+
 The features board is largely abstract. It has no idea of the technologies which are going to be used to fulfil the user stories. This is where the Implementations board comes in.
 Drill down through the features, from the top-level to the bottom. For each new feature having an ambiguous implementation, you need to define one.
 
