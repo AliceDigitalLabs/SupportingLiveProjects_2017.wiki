@@ -68,8 +68,15 @@ There is no further definition, so it's up to us. We want to use GitHubPages for
 
 ## [Investigations](https://trello.com/b/QxX9dY1H/investigations)
 
-The Investigations board is a list of investigations to be done to ensure that the team has enough understanding of the technologies it will use, to be able to make an estimate. When an investigation goes into the board, it goes into 'Pending'. 
-Someone needs to be assigned to it. That's the job of the  
+The Investigations board is a list of investigations to be done to ensure that the team has enough understanding of the technologies it will use, to be able to make an estimate. When an investigation goes into the board, it goes into 'To Do'. 
+Someone needs to be assigned to it. That's the job of the [TechLead](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Setting-up-your-team). When assigned, the team member puts the investigation into 'Pending'. When they have completed it, it goes into 'Done'.
+Investigations need a conclusion, and ideally some code, supporting it.
+
+
+## [Implementations]()
+
+
+
 
 
 
