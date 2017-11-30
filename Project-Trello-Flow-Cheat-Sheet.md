@@ -66,14 +66,10 @@ The [brief](https://github.com/TheUrbanWild/WildLogging/blob/master/docs/brief/b
 
 There is no further definition, so it's up to us. We want to use GitHubPages for this. So we flag an [investigation](https://trello.com/c/v9WG3Nzi/3-2-can-we-use-github-pages-for-this) to find out if it's suitable.
 
-
-
-
-
 ## [Investigations](https://trello.com/b/QxX9dY1H/investigations)
 
-You must go through the features: each feature which you encounter as you drill down through the layers which you do not undersrant how to implement
-
+The Investigations board is a list of investigations to be done to ensure that the team has enough understanding of the technologies it will use, to be able to make an estimate. When an investigation goes into the board, it goes into 'Pending'. 
+Someone needs to be assigned to it. That's the job of the  
 
 
 
