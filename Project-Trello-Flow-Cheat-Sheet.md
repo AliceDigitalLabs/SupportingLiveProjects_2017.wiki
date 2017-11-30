@@ -64,7 +64,7 @@ Drill down through the features, from the top-level to the bottom. For each new 
 For example: 
 The [brief](https://github.com/TheUrbanWild/WildLogging/blob/master/docs/brief/brief.md) has described a web-page which a casual user can use.
 
-There is no further definition, so it's up to us. We want to use GitHubPages for this. So we flag an investigation to find out if it's suitable.
+There is no further definition, so it's up to us. We want to use GitHubPages for this. So we flag an [investigation](https://trello.com/c/v9WG3Nzi/3-2-can-we-use-github-pages-for-this) to find out if it's suitable.
 
 
 
