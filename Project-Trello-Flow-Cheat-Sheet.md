@@ -40,11 +40,21 @@ Stop as soon as you hit a technology boundary.
 If your product is a Mobile App, for example, describe the UI which your characters will use as they perform their actions.
 
 For example:
-```
-Survey List: Add Survey Button - invokes the Survey Creator
-Survey Creator: Allows the user to create a Survey
-SurveyCreator: Survey Name Field - allows the user to define Survey: name
-```
+
+`SurveysMain` - main screen to list and create surveys. 
+Contains  
+* `SurveysMain:SurveysList`
+* `SurveysMain:AddSurveyButton`
+
+`SurveysMain:AddSurveyButton` - invokes the `SurveyCreator`:
+
+`SurveyCreator`- Allows the user to create a Survey. 
+Contains
+* `SurveyCreator:SurveyNameField`
+* `SurveyCreator:CreateButton`
+
+`SurveyCreator: SurveyNameField` - allows the user to define Survey:name
+
 This describes some UI, the way it interacts, and some of the data model.
 
 You can also describe an online service:
