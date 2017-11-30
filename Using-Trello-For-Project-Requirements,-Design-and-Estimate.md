@@ -17,6 +17,12 @@ There are no hard and fast rules about how the boards are used. It's up to you a
 
 ...however, here's a guide!:
 
+#### Example Organisation
+We have set up an example organisation for you to use as a template.  
+The organisation is called [The Urban Wild](https://github.com/TheUrbanWild). The organisation wants to enlist the help of members of the public to log wildlife in their local area. 
+It has set up a project to produce an app to do this. The project is called [Wild Logging](https://github.com/TheUrbanWild/WildLogging).  
+We have taken the project right through the requirements capture process, to give us a useful design and a set of tasks to produce that design.  
+
 ## [Project Overview](https://trello.com/b/rRl2fKYh/the-urban-wild)
 Use this board as the 'Front Door' to your project. Use it to tell people where to find important resources; the brief, people, repos and other boards in the project.  
 Beware privacy!
