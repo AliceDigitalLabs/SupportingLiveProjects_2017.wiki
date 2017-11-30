@@ -55,13 +55,17 @@ Contains:
 
 This describes some UI, the way it interacts, some of the data model and some sort of online service.
 
+It's not describing ANY form of implementation.
 
 ## [Implementations](https://trello.com/b/4Ho1KMNu/implementations)
 The features board is largely abstract. It has no idea of the technologies which are going to be used to fulfil the user stories. This is where the Implementations board comes in.
-Drill down through the features, from the top-level to the bottom. For each new feature for which implementation is ambiguous, you need to add an implementation.
+Drill down through the features, from the top-level to the bottom. For each new feature having an ambiguous implementation, you need to define one.
 
 For example: 
-`SurveyBuilderMobileApp` - has been described in the brief as 'cross-platform'
+The [brief](https://github.com/TheUrbanWild/WildLogging/blob/master/docs/brief/brief.md) has described a web-page which a casual user can use.
+
+There is no further definition, so it's up to us. We want to use GitHubPages for this. So we flag an investigation to find out if it's suitable.
+
 
 
 
