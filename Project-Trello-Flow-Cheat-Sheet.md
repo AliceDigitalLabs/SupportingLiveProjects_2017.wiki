@@ -72,17 +72,28 @@ The Investigations board is a list of investigations to be done to ensure that t
 Someone needs to be assigned to it. That's the job of the [TechLead](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Setting-up-your-team). When assigned, the team member puts the investigation into 'Pending'. When they have completed it, it goes into 'Done'.
 Investigations need a conclusion, and ideally some code, supporting it.
 
+## [Implementations](https://trello.com/b/4Ho1KMNu/implementations)
+This board simply contains statements about the technologies which are to be used to fulfil the features. Each statement must be backed by an investigation or a requirement of the brief.
 
-## [Implementations]()
+## [Design](https://trello.com/b/MLSRKRu2/design)
+The design board is a description of the actual components which will be constructed to fulfil the features.
+It is up to the [TechLead](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Setting-up-your-team) to ensure that each feature is fulfilled by the design, and to check-off the features in some way. We use labels on the features board to flag when a feature has a design fulfilment, and we link to the component responsible.
 
+Components are heavily coupled to the implementation choices which have been made. It not intended to have a a one-to-one mapping from features to components, simply components which *fulfil* features.
 
+## [Tasks]
+The Tasks board is where things really come together.
+When the the design is complete, the Tech Lead and Project Manager need to get together to create the tasks which build its components.
+A Task describes work done to build a component, or part of a component, by a SINGLE person. It has an estimate in hours. Try to chunk a task into the multiple hours, greater than 1.
 
+We use [Scrum For Trello](http://scrumfortrello.com/) help us.
 
+We define a set of lists in the Tasks Board. Each represents a Sprint. We use the [budget](https://github.com/TheUrbanWild/WildLogging/tree/master/docs/budget) to help us work out how many sprints we can work. A sprint lasts 2 weeks, and finishes with a deliverable.
 
+We order the tasks into sprints: tasks for foundation components go in first, followed by those to build their dependents.
 
+Again, it's up to the [TechLead](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Setting-up-your-team) to audit the design, to make sure that each component is fulfilled by a set of tasks.
 
+Scrum For Trello will add up all the estimates for you, to a total. Compare this with your budget!
 
  
-
-
-
