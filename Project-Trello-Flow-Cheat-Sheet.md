@@ -41,6 +41,10 @@ Stop as soon as you hit a technology boundary.
 If your product is a Mobile App, for example, describe the UI which your characters will use as they perform their actions.
 
 For example:
+`SurveyBuilderMobileApp` - a mobiel application to create surveys.  
+
+Contains:  
+* `SurveysMain` - the main screen
 
 `SurveysMain` - main screen to list and create surveys.   
 
