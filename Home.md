@@ -16,7 +16,7 @@ However if you stick to them, they will help you and your team produce a proper 
 ------------
 If you're after some example code go [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Example-Code)  
 If you need help with using Trello boards to help manage your team, go [[here|Using-Trello-For-Project-Requirements,-Design-and-Estimate]].  
-If you need to understand Prof. Dev formal course assessment, go [[here|Assessment]]  .
+If you need to understand Prof. Dev formal course assessment, go [[here|Assessment]].  
 If you're requesting a meeting, go [[here|Meetings]]  
 If you need support go [[here|Support]]  
 If you're setting up your team, go [[here|Setting-up-your-team]]  
