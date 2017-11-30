@@ -25,7 +25,10 @@ Beware privacy!
 Used as an informal board where people discuss ideas without cluttering up other boards. Ideas can be linked to later.
 
 ## [User Stories](https://trello.com/b/NE72yJ87/userstories)
-Used to define avatars who mirror real-life users actually use your future product. Use one card to describe one process a character or characters will use. Use it to shake out good ideas, UI, interactions etc. IMAGINE the product being used, and the parts which interact with the characters.
+Used to define avatars who mirror real-life users actually use your future product.  
+Use one card to describe one process a character or characters will use.  
+Use it to shake out good ideas, UI, interactions etc.  
+IMAGINE the product being used, and the parts which interact with the characters.
 
 ## [Features](https://trello.com/b/kt11GZlL/features)
 Use these boards with the brief and your user stories to describe the features of the MVP which your users interact with. 
