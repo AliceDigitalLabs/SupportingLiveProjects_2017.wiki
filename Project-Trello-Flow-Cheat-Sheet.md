@@ -32,7 +32,8 @@ IMAGINE the product being used, and the parts which interact with the characters
 
 ## [Features](https://trello.com/b/kt11GZlL/features)
 Use these boards with the brief and your user stories to describe the features of the MVP which your users interact with. 
-Then Layer your description to include the business layer.
+ 
+Layer your description to include the business layer.
 
 Be careful of the boundaries of your description. You are describing a UI (if required) and business objects and processes.
 Stop as soon as you hit a technology boundary.
