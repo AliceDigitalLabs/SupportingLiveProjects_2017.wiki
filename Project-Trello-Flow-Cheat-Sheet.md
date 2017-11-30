@@ -41,15 +41,17 @@ If your product is a Mobile App, for example, describe the UI which your charact
 
 For example:
 
-`SurveysMain` - main screen to list and create surveys. 
-Contains  
+`SurveysMain` - main screen to list and create surveys.   
+
+Contains:  
 * `SurveysMain:SurveysList`
 * `SurveysMain:AddSurveyButton`
 
 `SurveysMain:AddSurveyButton` - invokes the `SurveyCreator`:
 
-`SurveyCreator`- Allows the user to create a Survey. 
-Contains
+`SurveyCreator`- Allows the user to create a Survey.  
+
+Contains:
 * `SurveyCreator:SurveyNameField`
 * `SurveyCreator:CreateButton`
 
