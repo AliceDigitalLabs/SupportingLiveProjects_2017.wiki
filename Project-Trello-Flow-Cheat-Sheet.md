@@ -38,29 +38,30 @@ Layer your description to include the business layer.
 Be careful of the boundaries of your description. You are describing a UI (if required) and business objects and processes.
 Stop as soon as you hit a technology boundary.
 
-If your product is a Mobile App, for example, describe the UI which your characters will use as they perform their actions.
+If your product is an app, for example, describe the UI which your characters will use as they perform their actions.
 
 For example:
-`SurveyBuilderMobileApp` - a mobiel application to create surveys.  
+`CasualUseApplication` - a mobile web application to create observations of wild life.  
 
 Contains:  
-* `SurveysMain` - the main screen
+* `CasualUse:Homescreen` - the main screen
 
-`SurveysMain` - main screen to list and create surveys.   
 
 Contains:  
-* `SurveysMain:SurveysList`
-* `SurveysMain:AddSurveyButton`
+* `CasualUse:WildInputBox`
+* `CasualUse:LogItButton`
 
-`SurveysMain:AddSurveyButton` - invokes the `SurveyCreator`:
+`CasualUse:WildInputBox` - holds the name a of a species. When the user types, invokes the `WildLifeSuggestionProcess`, which contacts the `CasualUseAPI` and returns a set of `Living Thing`s.
 
-`SurveyCreator`- Allows the user to create `Survey`.  
 
-Contains:
-* `SurveyCreator:SurveyNameField`
-* `SurveyCreator:CreateButton`
 
-`SurveyCreator: SurveyNameField` - allows the user to define `Survey:name`
+
+
+
+
+
+
+
 
 This describes some UI, the way it interacts, and some of the data model.
 
@@ -74,7 +75,19 @@ The Survey API is a Remote RESTful Service
 The SurveyCreator sends the Survey to the Survey API.
 ```
 
+## [Implementations](https://trello.com/b/4Ho1KMNu/implementations)
+The features board is largely abstract. It has no idea of the technologies which are going to be used to fulfil the user stories. This is where the Implementations board comes in.
+Drill down through the features, from the top-level to the bottom. For each new feature for which implementation is ambiguous, you need to add an implementation.
 
+For example: 
+`SurveyBuilderMobileApp` - has been described in the brief as 'cross-platform'
+
+
+
+
+## [Investigations](https://trello.com/b/QxX9dY1H/investigations)
+
+You must go through the features: each feature which you encounter as you drill down through the layers which you do not undersrant how to implement
 
 
 
