@@ -49,13 +49,13 @@ Contains:
 
 `SurveysMain:AddSurveyButton` - invokes the `SurveyCreator`:
 
-`SurveyCreator`- Allows the user to create a Survey.  
+`SurveyCreator`- Allows the user to create `Survey`.  
 
 Contains:
 * `SurveyCreator:SurveyNameField`
 * `SurveyCreator:CreateButton`
 
-`SurveyCreator: SurveyNameField` - allows the user to define Survey:name
+`SurveyCreator: SurveyNameField` - allows the user to define `Survey:name`
 
 This describes some UI, the way it interacts, and some of the data model.
 
@@ -64,8 +64,9 @@ You can also describe an online service:
 The Survey API is a Remote RESTful Service
 ```
 (this comes from the brief, or early discussion)
+
 ```
-The Survey Creator sends the completed Survey Object to the Survey API.
+The SurveyCreator sends the Survey to the Survey API.
 ```
 
 
