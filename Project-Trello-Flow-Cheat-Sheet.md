@@ -53,27 +53,8 @@ Contains:
 
 `CasualUse:WildInputBox` - holds the name a of a species. When the user types, invokes the `WildLifeSuggestionProcess`, which contacts the `CasualUseAPI` and returns a set of `Living Thing`s.
 
+This describes some UI, the way it interacts, some of the data model and some sort of online service.
 
-
-
-
-
-
-
-
-
-
-This describes some UI, the way it interacts, and some of the data model.
-
-You can also describe an online service:
-```
-The Survey API is a Remote RESTful Service
-```
-(this comes from the brief, or early discussion)
-
-```
-The SurveyCreator sends the Survey to the Survey API.
-```
 
 ## [Implementations](https://trello.com/b/4Ho1KMNu/implementations)
 The features board is largely abstract. It has no idea of the technologies which are going to be used to fulfil the user stories. This is where the Implementations board comes in.
