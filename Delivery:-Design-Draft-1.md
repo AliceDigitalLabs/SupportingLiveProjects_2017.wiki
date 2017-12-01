@@ -13,7 +13,8 @@ We will be using the design to do these things:
 1. Help us plan construction of the product
 1. Help us write a proposal to our client, summarising the requirements, and costs.
 
-To help you understand what we mean, please take a look at our example project, [WildLogging](https://github.com/TheUrbanWild/WildLogging)
+To help you understand what we mean, please take a look at our example project, [WildLogging](https://github.com/TheUrbanWild/WildLogging). We also have a bit more how-to, [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
+
 
 ### What we need
 
