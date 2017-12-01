@@ -102,9 +102,7 @@ You will be estimating how long it takes to do each task, later.
 1. Your Tasks must fully implement your components
 1. You effort budget must be up to date
 
-
-
-
+Don't forget to email us :-)
 
  
 
