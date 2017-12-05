@@ -1,4 +1,4 @@
-Placeholder!## Workshop 4
+## Workshop 4
 
 ## Tell us you're coming!
 
