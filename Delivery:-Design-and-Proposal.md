@@ -14,12 +14,12 @@ To help you understand what we mean, please take a look at our example project, 
 
 ### What we need
 
-#### 1: Delivery Document: design.md
+#### 1: Delivery Document: proposal.md
 This is the top-level document of your delivery. 
 If you haven't yet done so, create a folder 'deliveries' in the top level of your project.
 create a folder:  
 ```
-delivery_01_12_2017
+delivery_15_12_2017
 ```  
 create a markdown file in the folder:  
 
