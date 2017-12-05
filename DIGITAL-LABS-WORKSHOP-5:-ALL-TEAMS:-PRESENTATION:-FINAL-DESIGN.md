@@ -29,7 +29,7 @@ We have taken the project right through the requirements capture process, to giv
 We have created example code for you to use in either a cross-platform app, or a single-page web application.
 
 #### Web Application
-You can find it demoed here: littlelist.github.io
+You can find it demoed here: https://littlelist.github.io/
 And the source code here: https://github.com/littlelist/littlelist.github.io/
 
 #### Mobile App
