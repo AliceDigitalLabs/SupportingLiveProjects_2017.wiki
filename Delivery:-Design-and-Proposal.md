@@ -7,8 +7,7 @@ This delivery is to check that you have successfully interpreted your brief:
 * You have broken your design into components and produced tasks to construct them.
 * You have estimated the effort required for each task, and have a total effort cost.
 * You have compared the cost with your effort budget and changed the design appropriately, to fit
-* You now have a realistic design and can propose it to your client!
-
+* You now have a realistic design and can propose it, as a Minimum Viable Product, to your client!
 
 To help you understand what we mean, please take a look at our example project, [WildLogging](https://github.com/TheUrbanWild/WildLogging). We also have a bit more how-to, [here](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Using-Trello-For-Project-Requirements,-Design-and-Estimate)
 
