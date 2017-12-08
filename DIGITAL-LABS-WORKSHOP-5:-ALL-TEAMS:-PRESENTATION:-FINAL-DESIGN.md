@@ -38,8 +38,8 @@ see the source code for this here: https://github.com/AliceDigitalLabs/little_li
 
 #### Maps
 ##### Web Application
-You can find it demoed here: https://theurbanwildtest.github.io/
-And the source code here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.github.io
+You can find it demoed here: https://theurbanwildtest.github.io/  
+And the source code here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.github.io  
 
 ##### Mobile App
 see the source code for the mobile app here: https://github.com/TheUrbanWildTest/TheUrbanWildTest.github.io/tree/master/Docs
