@@ -26,7 +26,7 @@ It has set up a project to produce an app to do this. The project is called [Wil
 We have taken the project right through the requirements capture process, to give us a useful design and a set of tasks to produce that design.  
 
 ### Example client code
-We have created example code for you to use in either a cross-platform app, or a single-page web application.
+We have created [example code](https://github.com/AliceDigitalLabs/SupportingLiveProjects_2017/wiki/Example-Code) for you to use in either a cross-platform app, or a single-page web application.
 
 #### Lists
 ##### Web Application
