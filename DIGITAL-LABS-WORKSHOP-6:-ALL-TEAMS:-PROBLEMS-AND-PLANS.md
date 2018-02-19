@@ -5,7 +5,7 @@
 Please register on [Eventbrite](https://www.eventbrite.co.uk/e/digital-labs-workshop-6-all-teams-problems-and-plans-tickets-43303644366)
 
 ## Workshop
-This workshop is about looking at what can be done to get your project ready for the Showcase event on March 12th
+This workshop is about looking at what can be done to get your project ready for the Showcase event on 16th March
 
 * If you have a laptop, please BRING IT!
 * If you have a smartphone, please INSTALL a TRELLO APP!
