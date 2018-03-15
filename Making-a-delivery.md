@@ -30,3 +30,6 @@ We love deliveries!
 3. Use google drive to share the file, or the folder it is in. Copy the link it gives you.
 4. Use your project Gmail account to send us an email via [Alice](mailto:alicedigitallabs@gmail.com). In the subject, put 'Delivery'. In the body, the link to the file.
 
+# Delivering a URL
+1. Github and Heroku give you free hosting. If you're going to use this for your project, then let us see you work!
+2. Use your project Gmail account to send us an email via [Alice](mailto:alicedigitallabs@gmail.com). In the subject, put 'Delivery'. In the body, the link to your site.
